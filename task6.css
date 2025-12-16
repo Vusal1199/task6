@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: beige;
+    display: flex;
+}
+
+section.bio {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: absolute;
+    width: 100%;
+}
+
+section.bio h1 {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+section.bio .table {
+    margin-top: 5%;
+    border: none;
+    width: 45%;
+    height: auto;
+    margin-left: 50px;
+}
+
+section.bio .table table {
+    border: none;
+    border-collapse: collapse;
+    width: 700px;
+    font-size: 20px;
+}
+
+
+section.bio .table table td:nth-child(2n+1) {
+    font-weight: bold;
+}
+
+section.bio .table table tr:nth-child(2n+1) {
+    background-color: chocolate;
+    color: white;
+    text-indent: 20px;
+}
+
+section.bio .table table tr:nth-child(2n) {
+    background-color: cornflowerblue;
+    text-indent: 20px;
+
+}
+
+section.bio .image {
+    width: 40%;
+    height: 20%;
+    margin-left: 20%;
+    margin-top: 100px;
+
+}
+
+section.bio .image img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    box-shadow: 15px 15px 15px rgb(154, 154, 154);
+}
+
+section.next-section1 {
+    width: 80%;
+    height: auto;
+    background-color: chocolate;
+    position: absolute;
+    margin-top: 35%;
+    margin-inline-start: 10%;
+    border-radius: 35px;
+}
+
+section.next-section1 p {
+    color: white;
+    font-size: 25px;
+    padding: 30px;
+    text-align: justify;
+    text-indent: 80px;
+}
+
+section.childhood {
+    width: 80%;
+    height: auto;
+    margin-top: 63%;
+    position: absolute;
+    margin-inline-start: 10%;
+}
+
+section.childhood h2 {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+section.childhood article {
+    border-radius: 25px;
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+section.childhood .one {
+    background-color: chocolate;
+}
+
+section.childhood .one p {
+    color: white;
+    font-size: 22px;
+}
+
+section.childhood .two {
+    background-color: cornflowerblue;
+}
+
+section.childhood .two p {
+    font-size: 22px;
+}
+
+section.childhood .three {
+    background-color: chocolate;
+}
+
+section.childhood .three p {
+    color: white;
+    font-size: 22px;
+}
+
+
+section.list-career {
+    margin-top: 90%;
+    width: 80%;
+    margin-inline-start: 10%;
+    position: relative;
+}
+
+section.list-career h2 {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+
+section.list-career ul li {
+    list-style-type: square;
+    padding: 10px;
+    font-size: 20px;
+    text-align: justify;
+}
+
+section.list-career ul li::marker {
+    color: black;
+}
+
+section.list-career ul li:nth-child(2n+1) {
+    background-color: chocolate;
+    color: white;
+}
+
+section.list-career ul li:nth-child(2n) {
+    background-color: cornflowerblue;
+    color: white;
+}
